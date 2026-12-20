@@ -3,7 +3,7 @@
 Documenting my BS Cybersecurity semester break progress—hands-on labs, notes, and mini write-ups.
 
 ## 10-Day Break Checklist
-- [ ] Day 1: TryHackMe Pre Security – Intro to Cyber Security
+- [x] Day 1: TryHackMe Pre Security – Intro to Cyber Security
 - [ ] Day 2: Network Fundamentals (IPs, LANs, OSI Model)
 - [ ] Day 3: How the Web Works (DNS, HTTP/HTTPS)
 - [ ] Day 4: Linux Fundamentals Part 1
