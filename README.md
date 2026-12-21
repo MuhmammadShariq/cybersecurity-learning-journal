@@ -1,15 +1,24 @@
-# Cybersecurity Learning Journal
+# Cybersecurity Learning Journal 🛡️
 
-Documenting my BS Cybersecurity semester break progress—hands-on labs, notes, and mini write-ups.
+Documenting my daily, hands-on progress on **TryHackMe (Pre Security Path)** during my semester break.
 
-## 10-Day Break Checklist
-- [x] Day 1: TryHackMe Pre Security – Intro to Cyber Security
-- [x] Day 2: Network Fundamentals (IPs, LANs, OSI Model)
-- [ ] Day 3: How the Web Works (DNS, HTTP/HTTPS)
-- [ ] Day 4: Linux Fundamentals Part 1
-- [ ] Day 5: Linux Fundamentals Part 2 & 3
-- [ ] Day 6: Nmap basics in legal lab environment
-- [ ] Day 7: Rest / Review & catch-up
-- [ ] Day 8: Windows CLI & Access/IAM basics
-- [ ] Day 9: Write first 1-page lab write-up
-- [ ] Day 10: Polish GitHub profile & publish LinkedIn setup
+## Rules I'm Following
+* Show up every day (consistency > cramming).
+* **No-AI-first rule:** Try for the first 15 minutes using docs, error messages, or built-in help before asking AI.
+
+---
+
+## 10-Day Pre Security Roadmap
+- [x] **Day 1–2:** Introduction to Cyber Security *(Offensive, Defensive, Careers, Mystery Chest, Recap)*
+- [ ] **Day 3:** Computer Fundamentals *(Hardware, Computer Types, Client-Server, Virtualisation, Cloud)*
+- [ ] **Day 4:** Operating Systems Basics *(OS Intro, Windows & Linux CLI Basics, OS Security)*
+- [ ] **Day 5:** Software Basics *(Encoding, Python & JS Demos, SQL Basics)*
+- [ ] **Day 6–7:** Network Fundamentals *(What is Networking, LAN, OSI Model, Packets & Frames)*
+- [ ] **Day 8:** How The Web Works *(DNS, HTTP/HTTPS, How Websites Work)*
+- [ ] **Day 9:** Attacks and Defenses *(CIA Triad, Cryptography, Hacker vs. Defender)*
+- [ ] **Day 10:** Review & Write a short summary of key takeaways below
+
+---
+
+## Key Takeaways (Updated as I go)
+* *Coming soon...*
